@@ -1,0 +1,6 @@
+[submodule "lib/inicpp"]
+	path = lib/inicpp
+	url = https://github.com/onepointerT/libinicpp.git
+[submodule "lib/jsoncpp"]
+	path = lib/jsoncpp
+	url = https://github.com/onepointerT/jsoncpp.git
