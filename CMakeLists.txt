@@ -18,7 +18,6 @@ include_directories( ${PROJECT_SOURCE_DIR}/include )
 include_directories( ${PROJECT_SOURCE_DIR}/include/dbion )
 
 add_subdirectory( lib/jsoncpp )
-#add_subdirectory( lib/inicpp )
 
 include_directories( lib/jsoncpp/include )
 include_directories( lib/jsoncpp/lib/inicpp/include )

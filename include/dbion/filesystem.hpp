@@ -33,11 +33,15 @@ class Directory
 {
 public:
     Directory( const std::string path );
+    Directory( const Directory& dir );
 
     typedef typename std::pair< std::string, bool > dircontent_t;
     typedef typename std::list< dircontent_t > dircontent_list_t;
 
     dircontent_list_t& walk() const;
+    dircontent_list_t& walk_recursively( const short mlevel = 1 
+                            , const std::string fname_contains = ""
+    );
 
     dircontent_list_t& content;
 
